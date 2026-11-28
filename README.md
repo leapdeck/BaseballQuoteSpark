@@ -28,20 +28,6 @@ Download on the App Store
 - **Official Website & Live Deck Preview:** [baseballquotespark.github.io](https://baseballquotespark.github.io/)
 - **Support:** [baseballquotespark.github.io/support/](https://baseballquotespark.github.io/support/)
 
-## 🗂️ Tech Stack & Project Structure
-
-Built with **Flutter** and **Dart** (`sdk: ">=3.0.0 <4.0.0"`, Material 3):
-
-- **State & Persistence:** `provider` (`QuotesProvider`) + `shared_preferences` for on-device favorites and feedback history
-- **Sharing & Web Support:** `share_plus` (`RepaintBoundary` PNG image capture + text fallback), `http`, and `web`
-- **Key Files:**
-  - `lib/main.dart` — App entry point, Material 3 theme, and full-screen splash transition
-  - `lib/models/quotes_data.dart` — `Quote` model, `quotes.json` loader, scenic field assignments, and alternating-author deck shuffle
-  - `lib/models/quotes_provider.dart` — Deck navigation, category filtering, search, background selection, and persisted favorites
-  - `lib/screens/home_screen.dart` — Swipeable `PageView` quote deck, dotted diamond navigation arrows, search/category/background/feedback sheets, and `3x` PNG card sharing
-  - `lib/services/feedback_submit*.dart` — Cross-platform in-app feedback submission service
-  - `quotes.json` & `assets/` — Curated quote dataset (`262` entries), 10 ballpark backgrounds (`assets/backgrounds/`), and splash artwork (`assets/splash/baseball_splash.jpg`)
-
 ## 📝 License
 
 BaseballQuoteSpark is under the MIT license. See the accompanying [LICENSE](LICENSE) for more information.
