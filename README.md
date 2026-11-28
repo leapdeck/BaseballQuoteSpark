@@ -1,6 +1,6 @@
 # ⚾✨ BaseballQuoteSpark
 
-Step up to the plate with **BaseballQuoteSpark**—an open-source Flutter quote app celebrating 260+ inspiring quotes from Black baseball trailblazers and Hall of Fame legends who made their mark on the game! Swipe through timeless wisdom from icons like Jackie Robinson, Hank Aaron, Willie Mays, Roberto Clemente, Satchel Paige, Josh Gibson, Dave Winfield, Ken Griffey Jr., Ernie Banks, and Bob Gibson—filter by mindset category, customize ballpark backgrounds, save your favorites, and share high-resolution quote cards. Play ball! ⚾🏆
+Step up to the plate with **BaseballQuoteSpark**—an open-source Flutter quote app celebrating 260+ inspiring quotes from Black baseball trailblazers and Hall of Fame legends who made their mark on the game! Swipe through timeless wisdom from icons like Jackie Robinson, Hank Aaron, Willie Mays, Roberto Clemente, Satchel Paige, Josh Gibson and more—filter by mindset category, customize ballpark backgrounds, save your favorites, and share high-resolution quote cards. Play ball! ⚾🏆
 
 <p align="center">
   <img alt="BaseballQuoteSpark" title="BaseballQuoteSpark" src="assets/splash/baseball_splash.jpg" width=300>
