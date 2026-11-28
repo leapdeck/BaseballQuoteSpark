@@ -27,8 +27,6 @@ Download on the App Store
 
 - **Official Website & Live Deck Preview:** [baseballquotespark.github.io](https://baseballquotespark.github.io/)
 - **Support:** [baseballquotespark.github.io/support/](https://baseballquotespark.github.io/support/)
-- **Privacy Policy:** [baseballquotespark.github.io/privacy/](https://baseballquotespark.github.io/privacy/)
-- **Give Feedback:** [tally.so/r/Pd5Q8e](https://tally.so/r/Pd5Q8e)
 
 ## 🗂️ Tech Stack & Project Structure
 
