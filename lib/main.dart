@@ -19,7 +19,7 @@ class BaseballBitsApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Baseball QuoteFloat',
+      title: 'Baseball QuoteSpark',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(

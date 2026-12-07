@@ -42905,7 +42905,7 @@ return s},
 $S:270}
 A.I_.prototype={
 L(a){var s=null
-return new A.zp(B.aax,"Baseball QuoteFloat",A.uz(s,A.axs(B.ag,s,s,B.Ds),!0,A.aB2(A.aG())),!1,s)}}
+return new A.zp(B.aax,"Baseball QuoteSpark",A.uz(s,A.axs(B.ag,s,s,B.Ds),!0,A.aB2(A.aG())),!1,s)}}
 A.FM.prototype={
 an(){return new A.V7()}}
 A.V7.prototype={
