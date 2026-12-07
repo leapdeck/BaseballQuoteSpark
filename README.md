@@ -25,8 +25,7 @@ Bookmark favorite quotes locally on your device, copy quote text in one tap, or 
 Download on the App Store  
 [![App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/sa/app/baseball-quotespark/id6824148004)
 
-- **Official Website & Live Deck Preview:** [baseballquotespark.github.io](https://baseballquotespark.github.io/)
-- **Support:** [baseballquotespark.github.io/support/](https://baseballquotespark.github.io/support/)
+- **Official Website:** [BaseballQuoteSpark.com](https://baseballquotespark.com/)
 
 ## 📝 License
 
@@ -71,4 +70,4 @@ We welcome 👩🏾‍💻👨🏾‍💻 additions! If you’d like to help imp
 
 ## 📬 Contact
 
-For feedback or questions feel free to [message](mailto:leapdeck1@gmail.com) ([baseballsmash1@gmail.com](mailto:baseballsmash1@gmail.com)) or visit our [Support page](https://baseballquotespark.github.io/support/) for assistance.
+For feedback or questions feel free to [message](mailto:leapdeck1@gmail.com) for assistance.
